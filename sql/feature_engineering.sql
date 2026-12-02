@@ -8,7 +8,6 @@
 DROP TABLE IF EXISTS features;
 
 CREATE TABLE features AS
-
 WITH
 
 -- ---------------------------------------------------------------------------
